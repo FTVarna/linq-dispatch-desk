@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/DispatchDesk/DispatchDesk.csproj" />
+  <Project Path="tests/DispatchDesk.Tests/DispatchDesk.Tests.csproj" />
+</Solution>
